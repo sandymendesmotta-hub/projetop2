@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sandy Mendes • Portfólio</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navegação -->
+  <header>
+    <nav class="navbar" role="navigation">
+      <a href="index.html">Home</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Seção principal (Hero) -->
+  <section class="hero">
+    <img src="imgsan.jpg.jpg" alt="Foto de Sandy Mendes" class="avatar">
+    <h1>Olá, eu sou <span>Sandy Mendes</span></h1>
+    <p class="tagline">Gestora empresarial & Especialista em Marketing Digital</p>
+    <p class="intro">Com criatividade, sensibilidade e olhar estratégico, transformo ideias em conteúdo que conecta.</p>
+  </section>
+
+  <main class="conteudo">
+    <h2>Habilidades</h2>
+    <ul class="habilidades">
+      <li>Gestão de mídias sociais</li>
+      <li>Criação de conteúdos estratégicos</li>
+      <li>Design gráfico</li>
+      <li>Gestão de projetos</li>
+      <li>Copywriting</li>
+      <li>Desenvolvimento Web (HTML e CSS)</li>
+      <li>Planejamento de marketing digital</li>
+      <li>Gestão empresarial</li>
+    </ul>
+
+    <hr>
+
+    <h2>Projeto em destaque</h2>
+    <div class="card destaque">
+      <img src="maricacapa1.jpg" alt="Maricá Experience">
+      <h3>Maricá Experience</h3>
+      <p>Site institucional para promover pontos turísticos e experiências da cidade de Maricá, com foco em navegação simples e apresentação visual clara.</p>
+      <p class="small">Protótipo acadêmico + proposta de evolução para integração de roteiros, hospedagem e gastronomia.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> • Sandy Mendes</p>
+  </footer>
+
+  <script>
+    // Atualiza o ano no rodapé automaticamente
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
